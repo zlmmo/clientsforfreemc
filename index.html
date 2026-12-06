@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MC Java Vault — a directory of Minecraft Java clients and utility mods.">
+  <title>MC Java Vault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">M</span><span>MC<span class="accent">JAVA</span> VAULT<small>CLIENT DATABASE</small></span></a>
+    <span class="status"><i></i> DIRECTORY ONLINE</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> THE JAVA CLIENT DIRECTORY</div>
+      <h1>FIND YOUR NEXT<br><span class="accent">CLIENT.</span></h1>
+      <p>Explore Minecraft Java clients, utility mods and launch tools in one place.</p>
+      <div class="hero-stats"><div><b id="total-count">10</b><small>LISTINGS</small></div><div><b>JAVA</b><small>EDITION</small></div><div><b>OPEN</b><small>DIRECTORY</small></div></div>
+    </section>
+
+    <section class="directory">
+      <div class="section-heading"><div><span class="eyebrow">DATABASE / 001</span><h2>CLIENT DATABASE</h2></div><span class="result-count" id="result-count">10 RESULTS</span></div>
+      <div class="controls">
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search clients..." autocomplete="off"></label>
+        <div class="filters" role="group" aria-label="Filter clients">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="Hacked client">Hacked clients</button>
+          <button class="filter" data-filter="Utility client">Utility</button>
+          <button class="filter" data-filter="Launcher">Launchers</button>
+        </div>
+      </div>
+      <div class="client-grid" id="client-grid"></div>
+      <p class="empty hidden" id="empty">No clients match that search.</p>
+    </section>
+
+    <section class="notice">
+      <div class="notice-icon">!</div><div><b>DOWNLOAD SAFETY</b><p>Only download from sources you trust. Client names and compatibility can change. Check files before running them, and follow the rules of the servers you play on.</p></div>
+    </section>
+  </main>
+  <footer><span>MC.JAVA VAULT</span><span>INDEPENDENT COMMUNITY DIRECTORY · NOT AFFILIATED WITH MOJANG</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
